@@ -1,2 +1,3 @@
-<div align="center"> pony town since 2023
+<div align="center"> pony town playersince 2023
 <div align="center">halfbadgrammarbye
+1<div align="center"> (°⩊°)
