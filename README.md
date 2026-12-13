@@ -1,5 +1,5 @@
 <div align="center"> pony town playersince 2023
  <div align="center">giftitem whisp
 <div align="center">invitepart friendreques& chatbubble mayturnedoff
-  <div align="center">will notable 2respond
+  <div align="center">will neverrespond
 bye1<div align="center"> (°⩊°)
